@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>clientmc – a Minecraft Java client for macOS</title>
+<meta name="description" content="clientmc is a Minecraft: Java Edition launcher and game client for macOS: Microsoft sign-in, performance mods, and hosting worlds with friends.">
+<style>
+  :root { --bg:#0b0f19; --card:#141a28; --line:#243049; --fg:#e7ecf5; --muted:#9aa6bd; --accent:#7fe0ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:56px 20px 72px; }
+  .logo { width:52px; height:52px; border-radius:12px; background:var(--accent); color:#0b0f19; display:grid; place-items:center; font:800 28px/1 ui-monospace,Menlo,monospace; }
+  h1 { font-size:40px; line-height:1.1; margin:18px 0 8px; }
+  h2 { font-size:20px; margin:0 0 10px; }
+  .lede { color:var(--muted); font-size:18px; margin:0 0 32px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px; margin:0 0 16px; }
+  ul { margin:0; padding-left:20px; }
+  li { margin:6px 0; }
+  a { color:var(--accent); }
+  p { margin:0 0 8px; }
+  footer { color:var(--muted); font-size:13px; margin-top:28px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo" aria-hidden="true">c</div>
+  <h1>clientmc</h1>
+  <p class="lede">A Minecraft: Java Edition launcher and game client for macOS, built for playing with friends.</p>
+
+  <section>
+    <h2>What it does</h2>
+    <ul>
+      <li>Signs players in with their own Microsoft account to play Minecraft: Java Edition they own.</li>
+      <li>Starts Minecraft 1.8.9 (Forge) and 26.x (Fabric) with performance improvements for Apple Silicon Macs.</li>
+      <li>Lets friends host a singleplayer world and invite each other to join it.</li>
+      <li>Manages mods, resource packs and shader packs, and changes the player's skin and cape on request.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How sign-in works</h2>
+    <ul>
+      <li>Players sign in on Microsoft's own sign-in page (in the browser or with a device code). clientmc never sees or stores passwords.</li>
+      <li>clientmc only asks for the <code>XboxLive.signin</code> permission, which it uses to obtain a Minecraft session for the game.</li>
+      <li>Sign-in tokens stay on the player's computer, encrypted with the system keychain, and are never sent to clientmc's servers.</li>
+      <li>Calls to Microsoft and Minecraft services are made one at a time, only when needed, and back off when rate-limited.</li>
+      <li>Players can remove an account in clientmc at any time, or revoke access at account.microsoft.com → Privacy → Apps and services.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>What it doesn't do</h2>
+    <ul>
+      <li>No cheats, no ban workarounds, no access to accounts the player doesn't own.</li>
+      <li>No selling or sharing of player data, no ads, no tracking.</li>
+      <li>clientmc does not include or distribute Minecraft; players need their own copy of Minecraft: Java Edition.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>clientmc is a personal project by <a href="https://github.com/FynnPiekarek">FynnPiekarek on GitHub</a>.</p>
+  </section>
+
+  <footer>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer>
+</main>
+</body>
+</html>
